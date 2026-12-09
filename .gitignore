@@ -88,6 +88,16 @@ env/
 .gradle/
 
 # ==============================
+# Terraform
+# ==============================
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+
+# ==============================
 # Archives & databases
 # ==============================
 *.zip
